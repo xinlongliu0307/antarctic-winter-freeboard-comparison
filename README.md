@@ -5,7 +5,7 @@ Code and derived outputs for:
 > Liu, X., Tilling, R. L., Corney, S. P., Fraser, A. D., and Heil, P. (2026).
 > **Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
 > Inter-Product Spread to Snow and Radar-Retrieval Contributions.**
-> Manuscript in revision at *The Cryosphere*.
+> Accepted for publication in *The Cryosphere*.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19977864.svg)](https://doi.org/10.5281/zenodo.19977864)
@@ -46,6 +46,7 @@ providers (see "Data products used" below).
 ```
 antarctic-winter-freeboard-comparison/
 ├── data/                       # Common masks, sector definitions, derived tables
+├── output/                     # Terminal output of each script
 ├── scripts/                    # Python + MATLAB processing and figure scripts
 ├── .gitignore
 ├── CITATION.cff                # Machine-readable citation metadata
@@ -53,7 +54,6 @@ antarctic-winter-freeboard-comparison/
 ├── README.md                   # This file
 ├── environment.yml             # Conda environment specification
 └── requirements.txt            # Pip requirement pins
-├── output/                     # Terminal output of each script
 ```
 
 ---
@@ -90,7 +90,7 @@ intermediate outputs to `data/` for use by the following step.
 | 05 | `NB05_bootstrap_uncertainty.py` | Year-level bootstrap (1,000 realisations) for spread and spread reductions |
 | 06 | `NB06_alternative_snow_reference_v2.py` | Alternative common snow references (Table A1) |
 | 07 | `NB07_figures_with_uncertainty_v2.py` | Harmonisation figures with confidence intervals |
-| 08 | `NB08_trend_sensitivity_tests.py` | Trend sensitivity (Tables 5 and 6; 2,000 bootstrap realisations) |
+| 08 | `NB08_trend_sensitivity_tests.py` | Trend sensitivity (Tables 5 and 6) |
 | 09 | `NB09_spread_vs_signal_v2.py` | Inter-product spread against seasonal-cycle amplitude and inter-annual range |
 | 10 | `NB10_reconcile_spread_sources.py` | Distributed LEGOS sea-ice freeboard against Equation 1 |
 
@@ -99,8 +99,6 @@ Checks added for the second minor revision (November 2026):
 | Script | Purpose |
 |---|---|
 | `C1_density_check.py` | Ratio of the distributed snow correction to snow thickness, by product and month |
-| `C2_sens_CT300.py` | Reruns Cases A–D and the bootstrap with Cryo-TEMPO at 300 kg m⁻³ (Table A2) |
-| `P1_offset_trend_pvalues.py` | Offset-trend p-values with a Student's t test (Table 6) |
 | `P2_check_tables_2_3.py` | Recomputes Tables 2 and 3 from the unrounded multi-year means |
 
 Terminal output of each script is in `output/`. `data/` mirrors the `processed/` directory used by the scripts.
@@ -114,17 +112,17 @@ Create the conda environment, activate it, and run the steps in order:
 ```bash
 conda env create -f environment.yml
 conda activate ms1-freeboard
-python scripts/00_inspect_raw_data.py
-python scripts/01_regrid_to_cci_grid.py
-python scripts/02_common_mask_and_sectors.py
-python scripts/03_snow_harmonisation.py
-python scripts/04_sector_means.py
-python scripts/05_bootstrap_uncertainty.py
-python scripts/06_alternative_snow_reference.py
-python scripts/07_figures_with_uncertainty.py
-python scripts/08_trend_sensitivity_tests.py
-python scripts/09_spread_vs_signal.py
-python scripts/10_reconcile_spread_sources.py
+python scripts/NB00_inspect_raw_data.py
+python scripts/NB01_regrid_to_cci_grid.py
+python scripts/NB02_common_mask_and_sectors.py
+python scripts/NB03_snow_harmonisation.py
+python scripts/NB04_chapter3_figures.py
+python scripts/NB05_bootstrap_uncertainty.py
+python scripts/NB06_alternative_snow_reference_v2.py
+python scripts/NB07_figures_with_uncertainty_v2.py
+python scripts/NB08_trend_sensitivity_tests.py
+python scripts/NB09_spread_vs_signal_v2.py
+python scripts/NB10_reconcile_spread_sources.py
 ```
 
 If you prefer `pip` over `conda`, an equivalent (Python ≥ 3.10) environment
@@ -136,7 +134,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The MATLAB figure scripts have been tested on MATLAB R2023a and later.
+Each script sets its input and output directories near the top (for example BASE); change these to your own paths before running.
 
 ---
 
@@ -182,7 +180,7 @@ root for machine-readable citation:
 > Liu, X., Tilling, R. L., Corney, S. P., Fraser, A. D., and Heil, P. (2026).
 > Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
 > Inter-Product Spread to Snow and Radar-Retrieval Contributions.
-> *The Cryosphere*, manuscript under review.
+> Accepted for publication in *The Cryosphere*
 > Preprint: https://doi.org/10.5194/egusphere-2026-662
 
 **Software / archived release**
