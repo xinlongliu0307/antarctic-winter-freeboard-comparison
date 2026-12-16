@@ -5,7 +5,7 @@ Code and derived outputs for:
 > Liu, X., Tilling, R. L., Corney, S. P., Fraser, A. D., and Heil, P. (2026).
 > **Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
 > Inter-Product Spread to Snow and Radar-Retrieval Contributions.**
-> Manuscript in revision at *The Cryosphere*.
+> Accepted for publication in *The Cryosphere*.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19977864.svg)](https://doi.org/10.5281/zenodo.19977864)
@@ -90,7 +90,7 @@ intermediate outputs to `data/` for use by the following step.
 | 05 | `NB05_bootstrap_uncertainty.py` | Year-level bootstrap (1,000 realisations) for spread and spread reductions |
 | 06 | `NB06_alternative_snow_reference_v2.py` | Alternative common snow references (Table A1) |
 | 07 | `NB07_figures_with_uncertainty_v2.py` | Harmonisation figures with confidence intervals |
-| 08 | `NB08_trend_sensitivity_tests.py` | Trend sensitivity (Tables 5 and 6; 2,000 bootstrap realisations) |
+| 08 | `NB08_trend_sensitivity_tests.py` | Trend sensitivity (Tables 5 and 6) |
 | 09 | `NB09_spread_vs_signal_v2.py` | Inter-product spread against seasonal-cycle amplitude and inter-annual range |
 | 10 | `NB10_reconcile_spread_sources.py` | Distributed LEGOS sea-ice freeboard against Equation 1 |
 
@@ -99,8 +99,6 @@ Checks added for the second minor revision (November 2026):
 | Script | Purpose |
 |---|---|
 | `C1_density_check.py` | Ratio of the distributed snow correction to snow thickness, by product and month |
-| `C2_sens_CT300.py` | Reruns Cases A–D and the bootstrap with Cryo-TEMPO at 300 kg m⁻³ (Table A2) |
-| `P1_offset_trend_pvalues.py` | Offset-trend p-values with a Student's t test (Table 6) |
 | `P2_check_tables_2_3.py` | Recomputes Tables 2 and 3 from the unrounded multi-year means |
 
 Terminal output of each script is in `output/`. `data/` mirrors the `processed/` directory used by the scripts.
@@ -182,7 +180,7 @@ root for machine-readable citation:
 > Liu, X., Tilling, R. L., Corney, S. P., Fraser, A. D., and Heil, P. (2026).
 > Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
 > Inter-Product Spread to Snow and Radar-Retrieval Contributions.
-> *The Cryosphere*, manuscript under review.
+> Accepted for publication in *The Cryosphere*
 > Preprint: https://doi.org/10.5194/egusphere-2026-662
 
 **Software / archived release**

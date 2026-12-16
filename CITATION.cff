@@ -8,7 +8,7 @@ title: >-
   and CryoSat-2: Attributing Inter-Product Spread to Snow and Radar-Retrieval
   Contributions"
 version: 1.1.0
-date-released: "2026-11-24"
+date-released: "2026-12-16"
 license: MIT
 repository-code: >-
   https://github.com/xinlongliu0307/antarctic-winter-freeboard-comparison
@@ -72,7 +72,7 @@ preferred-citation:
     Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
     Inter-Product Spread to Snow and Radar-Retrieval Contributions
   year: 2026
-  status: submitted
+  status: in-press
   journal: The Cryosphere
   doi: 10.5194/egusphere-2026-662
   url: https://doi.org/10.5194/egusphere-2026-662
