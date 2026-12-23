@@ -3,15 +3,17 @@
 Code and derived outputs for:
 
 > Liu, X., Tilling, R. L., Corney, S. P., Fraser, A. D., and Heil, P. (2026).
-> **Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
-> Inter-Product Spread to Snow and Radar-Retrieval Contributions.**
-> Accepted for publication in *The Cryosphere*.
+> **Antarctic sea-ice freeboard from Envisat and CryoSat-2: attributing
+> inter-product spread to snow and radar-retrieval contributions.**
+> *The Cryosphere*, 20, 7749–7778. https://doi.org/10.5194/tc-20-7749-2026
 
+[![Paper](https://img.shields.io/badge/The%20Cryosphere-10.5194%2Ftc--20--7749--2026-blue)](https://doi.org/10.5194/tc-20-7749-2026)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19977864.svg)](https://doi.org/10.5281/zenodo.19977864)
 [![Made with Python](https://img.shields.io/badge/Made%20with-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-A preprint of a brief communication version of this work is available on EGUsphere:
+The discussion paper (the original brief communication) and the full peer-review history
+(referee and editor reports, author responses and all manuscript versions) are available on EGUsphere:
 [doi:10.5194/egusphere-2026-662](https://doi.org/10.5194/egusphere-2026-662).
 
 A preprint of an earlier version of this work is available on ESS Open Archive:
@@ -171,17 +173,16 @@ together with the code at:
 ## How to cite
 
 If you use this code or the derived outputs, please cite both the
-forthcoming paper (or the preprint, while the paper is under review) **and**
-the archived release. A `CITATION.cff` file is provided in the repository
+published paper **and** the archived release.
+A `CITATION.cff` file is provided in the repository
 root for machine-readable citation:
 
-**Paper / preprint**
+**Paper**
 
 > Liu, X., Tilling, R. L., Corney, S. P., Fraser, A. D., and Heil, P. (2026).
-> Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
-> Inter-Product Spread to Snow and Radar-Retrieval Contributions.
-> Accepted for publication in *The Cryosphere*
-> Preprint: https://doi.org/10.5194/egusphere-2026-662
+> Antarctic sea-ice freeboard from Envisat and CryoSat-2: attributing
+> inter-product spread to snow and radar-retrieval contributions.
+> *The Cryosphere*, 20, 7749–LLLL. https://doi.org/10.5194/tc-20-7749-2026
 
 **Software / archived release**
 
