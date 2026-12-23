@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
   If you use this software, please cite both the archived release (this file)
-  and the manuscript / preprint listed under preferred-citation.
+  and the published paper listed under preferred-citation.
 type: software
 title: >-
   Python Scripts and Results for "Antarctic Sea-Ice Freeboard from Envisat
@@ -69,13 +69,15 @@ keywords:
 preferred-citation:
   type: article
   title: >-
-    Antarctic Sea-Ice Freeboard from Envisat and CryoSat-2: Attributing
-    Inter-Product Spread to Snow and Radar-Retrieval Contributions
+    Antarctic sea-ice freeboard from Envisat and CryoSat-2: attributing
+    inter-product spread to snow and radar-retrieval contributions
   year: 2026
-  status: in-press
   journal: The Cryosphere
-  doi: 10.5194/egusphere-2026-662
-  url: https://doi.org/10.5194/egusphere-2026-662
+  volume: 20
+  start: 7749
+  end: LLLL
+  doi: 10.5194/tc-20-7749-2026
+  url: https://doi.org/10.5194/tc-20-7749-2026
   authors:
     - family-names: Liu
       given-names: Xinlong
